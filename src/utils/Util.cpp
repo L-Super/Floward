@@ -188,9 +188,7 @@ std::optional<QRect> GetFocusCaretPosition() {
       // Convert Rect to screen coordinates
       MapWindowPoints(guiThreadInfo.hwndCaret, nullptr, reinterpret_cast<POINT*>(&rect), 2);
 
-      // Note: if Rect width is 10, but QRect width is 11
-      // The precision error is acceptable here
-      return QRect{rect.left, rect.top, rect.right, rect.bottom};
+      return QRect{rect.left, rect.top, rect.right - rect.left, rect.bottom - rect.top};
     }
   } while (false);
 

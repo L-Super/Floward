@@ -5,8 +5,8 @@ IDI_ICON1       ICON      @PRODUCT_ICON@
 
 // 版本信息
 VS_VERSION_INFO VERSIONINFO
- FILEVERSION @FILE_VERSION@
- PRODUCTVERSION @PRODUCT_VERSION@
+ FILEVERSION @RC_VERSION@
+ PRODUCTVERSION @RC_VERSION@
  FILEFLAGSMASK 0x3fL
 #ifdef _DEBUG
  FILEFLAGS 0x1L
@@ -22,11 +22,11 @@ BEGIN
         BLOCK "080404b0"
         BEGIN
             VALUE "CompanyName", "@COMPANY_NAME@"
-            VALUE "FileDescription", "@FILE_DESCRIPTION@"
-            VALUE "FileVersion", "@FILE_VERSION_STR@"
-            VALUE "LegalCopyright", "@LEGAL_COPYRIGHT@"
-            VALUE "ProductName", "@PRODUCT_NAME@"
-            VALUE "ProductVersion", "@PRODUCT_VERSION_STR@"
+            VALUE "FileDescription", "@APP_DESCRIPTION@"
+            VALUE "FileVersion", "@PROJECT_VERSION@"
+            VALUE "LegalCopyright", "@APP_COPYRIGHT@"
+            VALUE "ProductName", "@PROJECT_NAME@"
+            VALUE "ProductVersion", "@PROJECT_VERSION@"
         END
     END
     BLOCK "VarFileInfo"
